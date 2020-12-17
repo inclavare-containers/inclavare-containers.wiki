@@ -1,6 +1,3 @@
-
-# FAQ
-
 ## 如何添加私密变量？
 
 请参考[文档](https://docs.github.com/cn/free-pro-team@latest/actions/reference/encrypted-secrets)将敏感信息（主机IP，密码等）存储在仓库或组织Secret中，GitHub 使用 [libsodium 密封盒](https://libsodium.gitbook.io/doc/public-key_cryptography/sealed_boxes)对密码加密，并且在您于工作流程中使用它们之前一直保持加密状态。
