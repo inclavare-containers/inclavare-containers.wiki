@@ -55,7 +55,7 @@ GitHub 只要发现`.github/workflows`目录里面有`.yml`文件，就会自动
 
 5. 测试通过后，提交代码到inclavare containers仓库。
 
-# Q&A
+# FAQ
 
 ## 如何添加私密变量？
 
