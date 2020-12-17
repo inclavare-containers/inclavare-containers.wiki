@@ -8,7 +8,7 @@ GitHub 只要发现`.github/workflows`目录里面有`.yml`文件，就会自动
 
 目前Inclavare-containers支持七个测试工作流，具体信息可以查看下述表格：
 
-|                                                              | 运行环境     | 触发条件                             | 功能                      |
+|                    工作流                                     | 运行环境     | 触发条件                             | 功能                      |
 | ------------------------------------------------------------ | ------------ | ------------------------------------ | ------------------------- |
 | [commit_centos.yml](https://github.com/alibaba/inclavare-containers/blob/master/.github/workflows/commit_centos.yml) | 真实SGX1机器 | 给PR打上testing-before-checkin标签后 | 相关组件功能测试          |
 | [commit_ubuntu.yml](https://github.com/alibaba/inclavare-containers/blob/master/.github/workflows/commit_ubuntu.yml) | 真实SGX1机器 | 给PR打上testing-before-checkin标签后 | 相关组件功能测试          |
