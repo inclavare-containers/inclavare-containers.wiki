@@ -149,9 +149,9 @@ Github对forked 仓库进行限制的原因是：防止恶意攻击者使用该�
 
 - 解决方法是`Re-run jobs`。
 
-##  dragonwell-web/openjdk pods测试失败
+## dragonwell-web/openjdk pods测试失败
 
-- 所以测试都通过了，只有dragonwell-web 或者openjdk测试失败。
+- 所有测试都通过了，只有dragonwell-web 或者openjdk测试失败。
 - 由于网速原因导致dragonwell-web或者openjdk的pod没有启动起来。
 - 解决方法是`Re-run jobs`。
 
