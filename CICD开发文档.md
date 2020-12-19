@@ -10,15 +10,13 @@ GitHub 只要发现`.github/workflows`目录里面有`.yml`文件，就会自动
 
 |                    工作流                                     | 运行环境     | 触发条件                             | 功能                      |
 | ------------------------------------------------------------ | ------------ | ------------------------------------ | ------------------------- |
-| [commit_centos.yml](https://github.com/alibaba/inclavare-containers/blob/master/.github/workflows/commit_centos.yml) | 真实SGX1机器 | 给PR打上testing-before-checkin标签后 | 相关组件功能测试          |
-| [commit_ubuntu.yml](https://github.com/alibaba/inclavare-containers/blob/master/.github/workflows/commit_ubuntu.yml) | 真实SGX1机器 | 给PR打上testing-before-checkin标签后 | 相关组件功能测试          |
-| [commit_compile_check.yml](https://github.com/alibaba/inclavare-containers/blob/master/.github/workflows/commit_compile_check.yml) | Github机器   | 提交PR或者PUSH操作                   | 编译测试                  |
-| [manually_crictl_image.yml](https://github.com/alibaba/inclavare-containers/blob/master/.github/workflows/manually_crictl_image.yml) | Github机器   | 手动触发                             | 制作CI/CD测试镜像         |
-| [manually_repository_setup.yml](https://github.com/alibaba/inclavare-containers/blob/master/.github/workflows/manually_repository_setup.yml) | Github机器   | 手动触发                             | 更新部署仓库              |
-| [manually_wamr_image.yml](https://github.com/alibaba/inclavare-containers/blob/master/.github/workflows/manually_wamr_image.yml) | 真实SGX1机器 | 手动触发                             | 制作wamr参考镜像          |
-| [nightly.yml](https://github.com/alibaba/inclavare-containers/blob/master/.github/workflows/nightly.yml) | 真实SGX1机器 | 手动触发和Nightly触发(2AM CST)       | Nightly集成containerd测试 |
-
-
+| [commit_centos.yml](https://github.com/alibaba/inclavare-containers/blob/master/.github/workflows/commit_centos.yml) | SGX1 machine | 给PR打上testing-before-checkin标签后 | 相关组件功能测试          |
+| [commit_ubuntu.yml](https://github.com/alibaba/inclavare-containers/blob/master/.github/workflows/commit_ubuntu.yml) | SGX1 machine | 给PR打上testing-before-checkin标签后 | 相关组件功能测试          |
+| [commit_compile_check.yml](https://github.com/alibaba/inclavare-containers/blob/master/.github/workflows/commit_compile_check.yml) | Github build machine | 提交PR或者PUSH操作                   | 编译测试                  |
+| [manually_crictl_image.yml](https://github.com/alibaba/inclavare-containers/blob/master/.github/workflows/manually_crictl_image.yml) | Github build machine | 手动触发                             | 制作CI/CD测试镜像         |
+| [manually_repository_setup.yml](https://github.com/alibaba/inclavare-containers/blob/master/.github/workflows/manually_repository_setup.yml) | Github build machine | 手动触发                             | 更新部署仓库              |
+| [manually_wamr_image.yml](https://github.com/alibaba/inclavare-containers/blob/master/.github/workflows/manually_wamr_image.yml) | SGX1 machine | 手动触发                             | 制作wamr参考镜像          |
+| [nightly.yml](https://github.com/alibaba/inclavare-containers/blob/master/.github/workflows/nightly.yml) | SGX1 machine | 手动触发和Nightly触发(2AM CST)       | Nightly集成containerd测试 |
 
 以最常用[commit_centos.yml](https://github.com/alibaba/inclavare-containers/blob/master/.github/workflows/commit_centos.yml)测试为例子：
 
