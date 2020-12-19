@@ -123,7 +123,7 @@ Github对forked 仓库进行限制的原因是：防止恶意攻击者使用该�
 
 需要注意的是：pull_request 改成pull_request_target后，测试的代码是upstream的代码，不包含该pr修改的代码。需要把git ref 修改成`refs/pull/${{ github.event.pull_request.number }}/merge`，从而将该pr修改的代码merge进去。
 
-## 真实SGX机器上git版本大于等于2.18？
+## SGX machine上git版本大于等于2.18？
 
 在`run actions/checkout@v2`过程中，Git必须大于等于2.18版本，才可以在本机创建一个本地Git仓库。
 
@@ -136,24 +136,6 @@ Github对forked 仓库进行限制的原因是：防止恶意攻击者使用该�
 - 使用make -j${nproc}编译程序
 - 使用scratch镜像
 - 将安装依赖包等重复不变的步骤添加到测试镜像中
-
-# 运行稳定性问题
-
-目前CI/CD还存在稳定性问题，会因为网络问题导致测试失败，目前的workround方式是`Re-run jobs`。
-
-主要有以下两类：
-
-## 安装依赖失败
-
-- 由于网速问题导致安装依赖失败，从而报错`command not found`。
-
-- 解决方法是`Re-run jobs`。
-
-## dragonwell-web/openjdk pods测试失败
-
-- 所有测试都通过了，只有dragonwell-web 或者openjdk测试失败。
-- 由于网速原因导致dragonwell-web或者openjdk的pod没有启动起来。
-- 解决方法是`Re-run jobs`。
 
 # Github CI/CD的缺陷
 
