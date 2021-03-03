@@ -47,7 +47,7 @@ The last week of each month is specified as the planning week for unified planni
 
 ## Development Week Operation
 
-In the development phase, assignees need to start executing the assigned issue tasks, and the status and progress of the related issue tasks need to be updated and synchronized to the issue commen in a timely manner. After the issue is developed and self-tested, submit the pr and specify the corresponding reviewer until the merge is completed. Project stakeholders can directly communicate with each other in the project group if they have any questions or content exchanges.
+In the development phase, assignees need to start executing the assigned issue tasks, and the status and progress of the related issue tasks need to be updated and synchronized to the issue comment in a timely manner. When the issue is developed and self-tested, submit the pr and specify the corresponding reviewer until the merge is completed. Project stakeholders can directly communicate with each other in the project group if they have any questions or content exchanges.
 
 
 ## Release
