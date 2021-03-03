@@ -1,4 +1,4 @@
-** Each pr and issue must have at least one primary label, one priority label, and one or more sub-labels.
+Each pr and issue must have at least one primary label, one priority label, and one or more sub-labels.
 
 ## Main Label
 
