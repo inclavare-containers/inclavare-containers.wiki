@@ -12,7 +12,7 @@ You can use the issue-new issue path to add a new project and complete the descr
 
 ## PR Management
 
-Contributors can initiate Code review through pull request (pr). When creating a pr, the contributor can specify reviewer, set corresponding labels, and associate the pr with the corresponding project and milestone. The above management actions are not necessary for contributors.
+Contributors can initiate code review through pull request (pr). When creating a pr, the contributor can specify reviewer, set corresponding labels, and associate the pr with the corresponding project and milestone. The above management actions are not necessary for contributors.
 
 For reviewer or project owner, the pr management action must be performed before reviewing the pr: adjust or set the corresponding labels, and associate the pr with the corresponding project and milestone.
 
