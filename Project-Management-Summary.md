@@ -32,7 +32,7 @@ review the specific implementation process and steps of the target task.
 
 ## Weekly Meeting
 
-In order to standardize the project operation, timely synchronize the progress of the project. Weekly meetings will be held at 2:00 every Thursday in the form of Skype for Business online access, usually about 0.5-1 hour. The Meeting host will guide and preside over relevant topics.
+In order to standardize the project operation, timely synchronize the progress of the project. Weekly meetings will be held at 2:00 pm every Thursday in the form of Skype for Business online access. The Meeting host will guide and preside over relevant topics and it usually lasts 0.5-1 hour. 
 
 ## Topic 
 
